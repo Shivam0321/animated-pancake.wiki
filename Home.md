@@ -29,4 +29,4 @@ Question5   using an example, explain how the variables in python are dynamic in
      Answer :- In python, variables in python are dynamic in nature because they can change their type or value.  
 
 Example 👎   `
-[Example of question no 5])
+[Example of question no 5](https://github.com/Shivam0321/animated-pancake/blob/54e1d1b663cf9c32340b039eeea4a399b41627a8/Assignment%20for%20college%20wallah)
